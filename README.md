@@ -1,4 +1,4 @@
-This chatbot will allow users to interact with a collection of documents through a command-line interface. 
+This chatbot allows users to interact with a collection of documents through a command-line interface. 
 
 The system consists of two main components:
 
