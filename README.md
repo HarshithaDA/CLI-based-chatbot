@@ -1,4 +1,4 @@
-The chatbot will allow users to interact with a collection of documents through a command-line interface. 
+This chatbot will allow users to interact with a collection of documents through a command-line interface. 
 
 The system consists of two main components:
 
@@ -13,3 +13,8 @@ The MCP client consists of two main components:
 
 - MCP Client - A custom class created to make using the session easier
 - Client Session - The actual connection to the server (part of the MCP Python SDK)
+
+
+Reference:
+Anthropic Course: Building with the Claude API
+
